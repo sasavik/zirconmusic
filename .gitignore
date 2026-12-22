@@ -1,0 +1,21 @@
+# Rust
+/target/
+**/*.rs.bak
+
+# Tauri / build artifacts
+dist/
+build/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*.log

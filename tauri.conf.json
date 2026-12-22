@@ -1,0 +1,38 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "ZirconMusic",
+  "version": "0.4.0",
+  "identifier": "com.zirconmusic.desktop",
+  "build": {
+    "frontendDist": "./ui"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "ZirconMusic",
+        "width": 1340,
+        "height": 840,
+        "minWidth": 680,
+        "minHeight": 540,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": null,
+      "assetProtocol": {
+        "enable": true,
+        "scope": ["**", "C:/**", "\\\\?\\C:/**"]
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "resources": ["yt-dlp.exe"],
+    "icon": [
+      "icons/icon.ico"
+    ]
+  }
+}

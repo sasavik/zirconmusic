@@ -1,0 +1,22 @@
+[package]
+name = "zirconmusic"
+version = "0.4.0"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "protocol-asset"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", features = ["json", "rustls-tls", "socks"] }
+tokio = { version = "1", features = ["full"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+dirs = "5"
+urlencoding = "2.1"
+regex = "1"
+discord-rich-presence = "0.2"
+walkdir = "2"
+lofty = "0.21"
+base64 = "0.22"
